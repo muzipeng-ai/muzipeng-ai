@@ -13,13 +13,12 @@ I build tools with AI for work and home, from internal apps to a Claude Code rem
 | Project | Status | Description |
 |---|---|---|
 | `pad-console` | Coming with Episode 2 (Jan 2027) | A Claude Code remote control web page running on an old Android tablet, designed for LAN use only. |
-| 拾器工坊 tools | Placeholder | Tools crafted by 拾器工坊 — coming soon. |
 
 ## Where to Find Me
 
 - **B站**: 木子鹏先生
 - **YouTube**: `@muzipeng_ai`
-- **X**: `@muzipeng`
+- **X**: `@muzipeng_ai`
 - **Website**: https://muzipeng.com *(coming soon)*
 
 ---
